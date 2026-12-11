@@ -1,0 +1,15 @@
+# Exceptions to the lint job of .github/workflows/R-CMD-check.yaml (tools/lint_package.R):
+# the code-standard violations R/ had when the check started, one line per rule,
+# "<rule> <count>" (lintr 3.4.0). A count above its line fails a pull request, and so does
+# one below it until the line is lowered, so the list only shrinks.
+# Asana: https://app.asana.com/0/0/1221294147901415/f
+brace_linter 20
+commas_linter 30
+indentation_linter 19
+infix_spaces_linter 10
+line_length_linter 15
+paren_body_linter 16
+quotes_linter 5
+seq_linter 4
+spaces_left_parentheses_linter 16
+trailing_blank_lines_linter 1
