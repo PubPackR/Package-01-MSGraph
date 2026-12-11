@@ -14,5 +14,5 @@ numeric_to_excel_column <- function(zahl) {
     spalte <- paste0(LETTERS[rest + 1], spalte)
     zahl <- (zahl - rest) %/% 26
   }
-  return(spalte) # nolint
+  return(spalte)
 }
