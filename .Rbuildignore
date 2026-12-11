@@ -1,2 +1,4 @@
 ^MSGraph\.Rproj$
 ^\.Rproj\.user$
+^\.github$
+^tools$
