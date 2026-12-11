@@ -2,7 +2,7 @@
 #
 # Nothing here deploys. The host and the Shiny image install MSGraph from master with
 # install_github in their own runs (Shiny-0 shiny-server/internal-packages.yml), and the
-# R jobs image pins a commit (studyflix-apps images/r-runtime/renv.lock); a merge is
+# R jobs image pins a commit (Shiny-0 images/r-runtime/renv.lock); a merge is
 # none of these.
 #
 # Secrets: CI holds no credentials. SF_SECRET_BACKEND=env makes secretsR resolve from
